@@ -1,0 +1,8 @@
+newmtl SideMat
+Kd 0.2 0.6 1.0  # Голубой цвет боков
+
+newmtl TopMat
+Kd 1.0 0.2 0.2  # Красный верх
+
+newmtl BottomMat
+Kd 0.2 1.0 0.2  # Зеленый низ
